@@ -1,6 +1,6 @@
 {
   "ai": {
-    "provider": "openai-compatible",
+    "provider": "openai",
     "model": "Xing4.1-Preview",
     "base_url": "https://api-maas.teleai.com.cn/v1",
     "api_key_env": "TELEAI_API_KEY",
