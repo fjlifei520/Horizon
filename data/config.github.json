@@ -193,7 +193,7 @@
         "header": {
           "title": {
             "tag": "plain_text",
-            "content": "#{message_title}"
+            "content": "Horizon #{message_title}"
           },
           "template": "blue"
         },
