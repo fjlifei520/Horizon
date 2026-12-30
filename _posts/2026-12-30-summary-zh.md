@@ -6,287 +6,123 @@ lang: "zh"
 ---
 
 {% raw %}
-> 从 41 条内容中筛选出 19 条重要资讯。
+> 从 47 条内容中筛选出 20 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [glibc 26 年本地提权漏洞：OUTPUT\_CHARSET 未清除致免密 root](#item-tech-news-1) ⭐️ 8.0/10
-2. [Google 测试环境遭未授权外泄，AI 模型代码被窃](#item-tech-news-2) ⭐️ 8.0/10
-3. [GitHub 仓库声称证明数域上 GL\_n 的 Langlands 互反性](#item-tech-news-3) ⭐️ 8.0/10
-4. [SpaceX 向 FCC 申请部署 605 颗 Lunarlink 月球通信卫星](#item-tech-news-4) ⭐️ 8.0/10
-5. [Thysrael/Horizon：AI 个性化新闻雷达登上 GitHub 日榜](#item-tech-news-5) ⭐️ 7.5/10
-6. [raea：Rust/Bevy AI 渲染引擎登上 GitHub 趋势榜](#item-tech-news-6) ⭐️ 7.5/10
-7. [RAGFlow 登 GitHub 日热榜，定位转向智能体原生数据库](#item-tech-news-7) ⭐️ 7.5/10
-8. [Telegram 开源 TinyASR：INT4 量化 Zipformer 支持 75 种语言的端侧语音识别](#item-tech-news-8) ⭐️ 7.5/10
-9. [agent-sprite-forge：用代理技能生成 2D 游戏美术与浏览器游戏](#item-tech-news-9) ⭐️ 7.0/10
-10. [Rust 开源微信客户端 agent-wechat 登 GitHub 热榜](#item-tech-news-10) ⭐️ 7.0/10
-11. [Agent-Reach：开源 CLI 统一免费读取六大内容平台](#item-tech-news-11) ⭐️ 7.0/10
-12. [impeccable：面向编码代理的设计词汇与审查工具](#item-tech-news-12) ⭐️ 7.0/10
-13. [OpenAI 被曝明年销售自研芯片，广告收入拟覆盖免费用户成本](#item-tech-news-13) ⭐️ 7.0/10
-14. [谷歌 Gemini 测试端侧离线对话：可下载 Gemma 4 模型](#item-tech-news-14) ⭐️ 7.0/10
-15. [NHTSA 将特斯拉门把手调查扩大至约 370 万辆](#item-tech-news-15) ⭐️ 7.0/10
+1. [谷歌测试环境遭入侵，两款 Gemini 模型代码被窃](#item-tech-news-1) ⭐️ 8.0/10
+2. [ConfusedTCP：Linux 默认配置下的远程内核内存破坏漏洞](#item-tech-news-2) ⭐️ 8.0/10
+3. [SpaceX 向 FCC 申请部署 605 颗 Lunarlink 月球通信卫星](#item-tech-news-3) ⭐️ 8.0/10
+4. [Rust 开源微信客户端 agent-wechat 登上 GitHub 趋势榜](#item-tech-news-4) ⭐️ 7.5/10
+5. [glibc 26 年老漏洞：无密码本地提权至 root](#item-tech-news-5) ⭐️ 7.5/10
+6. [匿名仓库声称证明 GL\_n 数域朗兰兹互反律与广义黎曼猜想](#item-tech-news-6) ⭐️ 7.5/10
+7. [Telegram 开源 TinyASR：75 种语言、30–38 MiB 的端侧语音识别模型](#item-tech-news-7) ⭐️ 7.5/10
+8. [英伟达客户考虑替代芯片，谷歌 2027 年 TPU 产量或追平英伟达](#item-tech-news-8) ⭐️ 7.5/10
+9. [agent-sprite-forge：AI 技能把需求变成可玩的浏览器游戏](#item-tech-news-9) ⭐️ 7.0/10
+10. [Decepticon 登 GitHub 热榜：自主红队 AI 代理单日涨 2,508 星](#item-tech-news-10) ⭐️ 7.0/10
+11. [raea 开源引擎：AI 指导创作，React/TypeScript 渲染视频与 3D](#item-tech-news-11) ⭐️ 7.0/10
+12. [RAGFlow 登 GitHub 趋势榜：日增 280 星，定位 agent-native 上下文基础设施](#item-tech-news-12) ⭐️ 7.0/10
+13. [Agent-Reach：AI 代理的零费用多平台读取搜索 CLI](#item-tech-news-13) ⭐️ 7.0/10
+14. [impeccable：面向 AI 编码代理的设计词汇工具](#item-tech-news-14) ⭐️ 7.0/10
+15. [小型、奇特、依赖性强：从零构建语言模型（视频）](#item-tech-news-15) ⭐️ 7.0/10
+16. [微软 CEO 纳德拉发文质疑 AI 能否真正改善普通人生活](#item-tech-news-16) ⭐️ 7.0/10
 
 **科技博客**
-1. [面向 vLLM-Omni 的 Cloud TPU 后端发布](#item-tech-blog-1) ⭐️ 5.0/10
+1. [vLLM-Omni 云 TPU 后端发布：图像与视频生成](#item-tech-blog-1) ⭐️ 5.0/10
 
 **财经新闻**
-1. [六部门印发城市基础设施建设“十五五”规划](#item-finance-news-1) ⭐️ 9.0/10
-2. [蚂蚁集团孵化公司 RobbyAnt 完成 60 亿元 A 轮融资](#item-finance-news-2) ⭐️ 7.0/10
-3. [2027 年国家补贴政策公布，住宅电梯更新、清洁机器人获支持](#item-finance-news-3) ⭐️ 7.0/10
+1. [六部门印发城市基础设施建设“十五五”规划](#item-finance-news-1) ⭐️ 8.0/10
+2. [2027 年设备更新和以旧换新国家补贴政策公布](#item-finance-news-2) ⭐️ 7.5/10
+3. [2026 年预测市场回顾：交易量激增与监管之争将延续至 2027 年](#item-finance-news-3) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [glibc 26 年本地提权漏洞：OUTPUT\_CHARSET 未清除致免密 root](https://wakefield.co/research/glibc-local-privilege-escalation) ⭐️ 8.0/10
+### [谷歌测试环境遭入侵，两款 Gemini 模型代码被窃](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) ⭐️ 8.0/10
 
-安全研究机构 Wakefield 发布深度研究，披露 glibc 中一个存在 26 年的本地提权漏洞，本地用户无需密码即可获得 root。根因是 glibc 在安全执行场景下未清除 OUTPUT\_CHARSET 环境变量，字符集解析中的字符串处理缺陷被用来向 setuid 进程注入字节。Hacker News 上的讨论以实质性技术辩论为主，而非单纯炒作。
+谷歌确认其托管 Gemini 模型的独立云测试环境在 12 月 24 日至 25 日遭到网络入侵，攻击者利用与员工凭据相关的漏洞，窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已广泛提供模型的代码副本。安全团队已阻断攻击者对测试环境的访问，且没有迹象显示模型被篡改、存在内部人员参与，客户、用户及训练数据也未遭未授权访问，未发布的下一代模型未被触及。谷歌正配合执法部门调查，并称针对 AI 公司模型代码的窃取与蒸馏尝试持续增多。
 
-hackernews · MrFinch · 12月29日 20:01 · [社区讨论](https://news.ycombinator.com/item?id=51109070)
+hackernews · acossta · 12月29日 14:16 · [社区讨论](https://news.ycombinator.com/item?id=51104011)
 
-**「背景」** glibc 在运行 setuid 程序时会进入安全执行模式（AT\_SECURE），本应清除危险环境变量以防提权，但特权变量黑名单漏掉了 1999 年 8 月引入的 OUTPUT\_CHARSET。该变量名义上用于指定错误信息的字符集，实际却接受可编程的替换规则并忽略未知选项，攻击者正是利用这些缝隙把字节注入 su 等 setuid 进程。该问题被追踪为 CVE-2026-136270（CVSS 7.8），影响 glibc 2.2 至 2.44。
+**「背景」** 模型代码与权重是 AI 实验室的核心知识产权，测试环境因此通常依赖零信任等访问控制来限制非特权访问。此次事件发生在前沿实验室与开放权重实验室围绕模型能力提取（蒸馏）争议持续的背景下，这也是社区讨论将其与开放权重模型来源怀疑联系起来的原因。
 
-**「影响」** 任何本地用户在未修复的系统上都可以借 su 等 setuid 程序提权到 root；glibc 已于 2026 年 12 月 8 日修复该漏洞，管理员应确认系统已更新。与 Dirty COW 类似，此漏洞要求攻击者已拥有本地账户，多租户云环境尤需及时打补丁。基于 musl 的 Alpine 等发行版不受此漏洞影响。
+**「影响」** 由于客户、用户和训练数据均未受影响，直接用户无需采取行动；但对运营类似模型测试环境的组织而言，事件提示需审查员工凭据相关的访问控制与凭据管理，因为此次攻击的入口正是与员工凭据相关的漏洞。
 
-**「社区讨论」** 评论者 BoppreH 认为根因是“不必要的字符串操作”：黑名单漏掉 OUTPUT\_CHARSET、字符集名接受可编程替换规则、未知选项被静默忽略，使字节得以注入 setuid 进程；另有用户 tux1968 指出文章未附 exploit.py，无法自行验证漏洞是否可用。
+**「社区讨论」** 评论中最有价值的分歧在于对事件细节的解读：gabriela\_c 指出博客称窃取的是“代码”而非“模型”，推测实际被提取的可能是推理引擎；giwook 则质疑谷歌在未影响用户的情况下主动公开此事的动机。gnfargbl 将事件置于前沿实验室与开放权重实验室互相指责蒸馏的张力中讨论，ljoshua 则关注零信任等访问控制为何未能阻止此次入侵；这些均为评论者观点，非已确认事实。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">glibc local root bug, CVE-2026-136270 · Wakefield</a></li>
-<li><a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">26-Year-Old glibc Flaw Could Let Local Attackers Escalate ...</a></li>
-<li><a href="https://access.redhat.com/security/cve/cve-2026-136270">CVE-2026-136270 - Red Hat Customer Portal</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Dirty_COW">Dirty COW - Wikipedia</a></li>
-<li><a href="https://bugs.launchpad.net/qemu/+bug/807893">Bug #807893 “qemu privilege escalation ” : Bugs : QEMU</a></li>
-
-</ul>
-</details>
-
-**标签**: `#security`, `#glibc`, `#Linux`, `#vulnerability research`, `#privilege escalation`
+**标签**: `#security incident`, `#AI model exfiltration`, `#Google`, `#insider access controls`, `#frontier vs open-weight models`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Google 测试环境遭未授权外泄，AI 模型代码被窃](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) ⭐️ 8.0/10
+### [ConfusedTCP：Linux 默认配置下的远程内核内存破坏漏洞](https://www.openwall.com/lists/oss-security/2026/12/29/9) ⭐️ 8.0/10
 
-Google 通过官方博客披露，其一处测试环境遭到未授权访问，AI 模型代码被外泄，分析称这是一起重大安全漏洞。事件经《卫报》与《纽约时报》报道后，在 Hacker News 上引发关于专有 AI 基础设施脆弱性的大量讨论，核心损害是专有模型代码的流失。
+安全研究人员通过 oss-security 邮件列表披露了 ConfusedTCP，这是一个可在 Linux 默认配置下被远程利用的内核内存破坏漏洞，未修改的系统无需任何特殊设置即受影响。披露同时附带一项网络层缓解措施：用 iptables 的 u32 匹配规则丢弃伪造的 ICMP destination-unreachable 报文。漏洞影响所有未应用补丁的默认配置 Linux 系统。
 
-hackernews · acossta · 12月29日 14:16 · [社区讨论](https://news.ycombinator.com/item?id=51104011)
+hackernews · agusnicco · 12月29日 20:17 · [社区讨论](https://news.ycombinator.com/item?id=51109304)
 
-**「背景」** 据 Google 官方博客，2026 年 12 月 24 日和 25 日，Google 遭遇网络入侵，目标是托管 Gemini 模型的独立云测试环境。《卫报》报道称，黑客获取了两个 Gemini AI 模型背后代码的副本；《彭博社》则称这是已知针对大型 AI 开发商的同类成功网络攻击之一。Google 表示，没有模型篡改、内部人员参与或客户、用户及训练数据被未授权访问的迹象。
+**「背景」** 远程内核内存破坏指攻击者无需在目标机器上拥有任何权限，仅通过发送特制网络报文即可破坏内核内存。该漏洞的触发路径与内核处理 ICMP 错误报文有关——披露给出的缓解措施正是丢弃伪造的 ICMP destination-unreachable 报文，说明攻击面位于 ICMP 报文处理与 TCP 连接的交界处。
 
-**「影响」** 据评论者转述的博客内容，攻击者利用一名员工的凭据获取了两个广泛可得 AI 模型版本的代码副本；对 Google 而言，这构成专有知识产权的直接损失，Hacker News 评论者认为即便没有用户数据泄露这也是重大打击。对其他团队而言，托管模型代码的测试环境中的凭据管理与隔离控制值得复核。
+**「影响」** 根据 oss-security 公告（CVE-2026-157840），远程内核内存破坏自 Linux v3.6（2012-09-30 合入）起成为可能：内核会跟随一个可被外部影响的指针查找 per-CPU 统计计数器并递增它，从而破坏内核内存，可能导致内核 panic 或潜在的远程代码执行。这意味着自 2012 年以来的大量内核版本均受影响；在补丁就绪前，管理员可先部署丢弃伪造 ICMP destination-unreachable 报文的 iptables 规则以降低风险。此外，近期还披露了同样位于 TCP 栈的 NoisyTCP（CVE-2026-99288）远程内核 panic 漏洞，与本漏洞形成呼应。
 
-**「社区讨论」** 讨论中最有价值的分歧是事件范围：gabriela\_c 指出博客先称攻击者用员工凭据获取了两个广泛可得 AI 模型版本的代码，随后又称未发现访问其他模型的迹象，读起来更像是推理引擎等代码被提取并在其基础设施上运行推理。gnfargbl 则将事件置于前沿实验室与开放权重实验室的张力中：前者一边宣称接近 RSI、一边通过监管、训练数据限制和护栏抬高门槛，后者则被怀疑靠提取前沿权重获得竞争力。
+**「社区讨论」** 社区讨论中最有实际价值的是 jwilk 指出邮件列表归档中的 iptables 命令因格式问题被损坏，并给出修正后的完整命令：sudo iptables -I INPUT \! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 '0&gt;&gt;22&amp;0x3C@20=0x7f000006' -j DROP。grey-area 则质疑公告中『影响范围：Universal』的说法，指出 7.4 版本并不受影响，并追问为何漏洞在补丁发布后才被披露。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas">Cyber-attackers steal code linked to Google ’s Gemini AI models</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code">Google Says Hacker Stole Gemini AI Model Code in Cloud Breach</a></li>
+<li><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">oss-security - CVE -2026-157840 &quot; ConfusedTCP &quot;: Linux remote ...</a></li>
+<li><a href="https://nolimitcloud.eu/blogs/security/cve-2026-99288-noisytcp-remote-kernel-panic">NoisyTCP ( CVE -2026-99288): Remote Kernel Panic in Linux TCP ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Security`, `#Data Exfiltration`, `#Google`, `#Machine Learning`, `#Cybersecurity`
+**标签**: `#linux-kernel`, `#security-vulnerability`, `#networking`, `#kernel-exploitation`, `#open-source`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [GitHub 仓库声称证明数域上 GL\_n 的 Langlands 互反性](https://github.com/constantterm/gln) ⭐️ 8.0/10
+### [SpaceX 向 FCC 申请部署 605 颗 Lunarlink 月球通信卫星](https://x.com/SpaceX/status/2137941292189372851/photo/1) ⭐️ 8.0/10
 
-一个新的 GitHub 仓库 constantterm/gln 声称证明了数域上 GL\_n 的 Langlands 互反性，这是 Langlands 纲领中最重要的特殊情形之一，目前尚未经专家验证。社区分析（200 条评论）指出，该仓库可能是数学家 Alpöge 此前删减版发布的未删减版本，线索是 100 列换行等格式特征，但作者身份仍未确认。若证明成立，它将同时触及 Fontaine-Mazur、广义 Ramanujan、权-单值性猜想等多个顶级公开问题，但这些推论目前均为条件性而非已确立结论。
+SpaceX 已向美国联邦通信委员会（FCC）提交申请，拟部署 605 颗“Lunarlink”卫星：288 颗部署在月球轨道以覆盖月面，317 颗部署在地月空间，为星舰等往返航天器提供通信中继。环月部分最多设 10 个轨道层，高度在 300 至 1800 公里之间，并在 300 公里以下增设高分辨率月面成像专用层；卫星单颗约 2500 公斤、设计寿命 5 年，由星舰发射，主要通过光学链路回传并互联星链网络，依托相控阵天线支持月球车遥控、月面导航及载人航天器数据传输。这是尚待审批的申请而非已部署的系统，且原始信息来自二手聚合渠道，细节尚需 FCC 文件独立核实。
 
-hackernews · eab- · 12月29日 11:58 · [社区讨论](https://news.ycombinator.com/item?id=51102377)
+telegram · zaihuapd · 12月29日 16:39
 
-**「背景」** Langlands 纲领由加拿大数学家 Robert Langlands 于 1960 年代末提出，是关于数论、自守形式与表示论（及其几何形式）之间联系的一系列猜想，GL\_n 互反性是其中的核心情形。社区怀疑的作者 Levent Alpöge 是一名数论背景的数学家，自 2024 年起任职于 AI 公司 Anthropic。
+**「背景概念」** 该申请的核心思路是把星链验证过的“星座＋星间光链路”模式延伸到地月空间：月面流量经环月卫星与地月空间中继卫星逐跳回传，再通过光学链路汇入星链网络，从而摆脱月面任务对地球端深空测控链路在容量与可见性上的限制。
 
-**「影响」** 若该证明通过专家验证，数论研究者将首次拥有数域上 GL\_n 互反性的完整论证，并可推进 Grand Riemann Hypothesis、Fontaine-Mazur、广义 Ramanujan 等多个公开问题；Scientific American 已以“数学的大统一理论是否已被 AI 解决”为题报道此事。同时，Alpöge 已于 2026 年 11 月 20 日发布黎曼假设的形式化证明，若本仓库亦出自其手，这将是短期内又一重大声称，仍需独立验证；在此之前，依赖该结果的下游结论（如椭圆曲线模性）不能视为已确立事实。
-
-**「社区讨论」** 在 Hacker News 的讨论（288 分、200 条评论）中，xcodevn 通过 100 列换行特征比对指出该仓库很可能是 Alpöge 此前删减版发布的未删减版本；QuesnayJr 将其映射到 ProofAtlas 前 100 开放问题的多个条目（Langlands 互反性第 9、椭圆曲线模性第 21、Fontaine-Mazur 第 27、广义 Ramanujan 第 47 等）；mfn 则讨论 AI 形式化证明可能改变问题发现与求解之间不对称的研究结构。这些均为社区观点，而非已验证事实。
+**「影响与前提」** 若获 FCC 批准，月球车遥控、月面导航与载人航天器数据传输将可经星链光链路获得持续服务，降低对地球端深空测控资源的依赖；目前审批仍是前提——据 The Defense News 报道，申请于 2026 年 12 月 28 日由 SpaceX 子公司 Space Exploration Holdings, LLC 以 FCC 文件号 SAT-LOA-20261228-00510 提交，AeroTime 与 WESH 也报道了同一涵盖通信、导航与成像服务的申请。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Alp%C3%B6ge&#x27;s_proof_of_the_Riemann_hypothesis">Alpöge&#x27;s proof of the Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Geometric_Langlands_correspondence">Geometric Langlands correspondence - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Langlands_program">Langlands program - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis">Generalized Riemann hypothesis - Wikipedia</a></li>
-<li><a href="https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/">Was math’s ‘ grand unified theory’ just solved by... | Scientific American</a></li>
+<li><a href="https://www.aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites">SpaceX seeks to bring high-speed internet to the Moon - AeroTime</a></li>
+<li><a href="https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323">SpaceX seeks FCC approval for 605-satellite LunarLink network</a></li>
+<li><a href="https://www.thedefensenews.com/news-details/SpaceX-Seeks-FCC-Approval-for-605-Satellite-Lunarlink-Network-Around-the-Moon/">SpaceX Seeks FCC Approval for 605-Satellite Lunarlink Network ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#mathematics`, `#Langlands reciprocity`, `#number theory`, `#open source`, `#proof verification`
+**标签**: `#SpaceX`, `#Lunarlink`, `#satellite constellations`, `#space communications`, `#FCC filings`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [SpaceX 向 FCC 申请部署 605 颗 Lunarlink 月球通信卫星](https://x.com/SpaceX/status/2137941292189372851/photo/1) ⭐️ 8.0/10
+### [Rust 开源微信客户端 agent-wechat 登上 GitHub 趋势榜](https://github.com/thisnick/agent-wechat) ⭐️ 7.5/10
 
-SpaceX 已向美国联邦通信委员会（FCC）提交申请，拟建设由 605 颗卫星组成的 "Lunarlink" 月球通信星座：288 颗部署在环月轨道以覆盖月面，317 颗部署在地月空间，为星舰等往返航天器提供通信中继。环月部分设最多 10 个轨道层，高度 300–1800 公里，并在 300 公里以下增设高分辨率月面成像专用层；单星约 2500 公斤、设计寿命 5 年，由星舰发射，主要通过光学链路回传并与星链互联，依托相控阵天线支持月球车遥控、月面导航及载人航天器数据传输。需注意这是申请而非已获批部署，且细节来自 Telegram 二次转载，尚待 FCC 文件核实。
+Rust 开源项目 thisnick/agent-wechat 登上 GitHub 趋势榜，单日新增 1,877 星，总星数达 5,272。该项目定位为开源微信客户端替代方案，支持桌面端、CLI、API 与 AI 代理（OpenClaw）接入。由于微信生态封闭，开源客户端本就稀少，这一趋势信号反映出社区对可编程微信接入方案的兴趣。
 
-telegram · zaihuapd · 12月29日 16:39
+github · thisnick · 12月30日 03:07
 
-**「背景概念」** 月面任务（月球车、载人着陆器等）需要持续通信，但月球本身会遮挡地球视线，环月与地月中继卫星是绕障通信的必要基础设施；向 FCC 提交申请是此类卫星系统正式部署前的许可步骤。
+**「背景」** 微信官方客户端封闭且缺乏公开接口，开源替代方案因此少见。agent-wechat 的思路是在服务器上运行你的微信账号而无需官方应用：通过命令行读取聊天、发送消息和文件，让 OpenClaw 代理代为回复，或基于 HTTP API 构建自己的集成。
 
-**「影响与兼容性」** 若获 FCC 批准，Lunarlink 将成为面向星舰中继与月面探测的大型商业通信基础设施；NASA 正通过 LunaNet 框架（由 SCaN 主导、与 ESA 和 JAXA 商定的标准）允许产业界建设兼容的卫星、着陆器与中继服务，其自身的 LDN 星座设计也在按 LCRNS 需求推进。SpaceX 是否让 Lunarlink 兼容 LunaNet 标准将决定它与 NASA 及国际月球任务体系的互操作性，而申请内容未提及这一点，是潜在兼容性关注点。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.nasa.gov/communicating-with-missions/lunanet/">LunaNet - NASA</a></li>
-<li><a href="https://moonbasechallenge.org/communication-networks/">Communication Networks - NASA Moon Base Challenge</a></li>
-<li><a href="https://ntrs.nasa.gov/api/citations/20250006883/downloads/AAS_25_758_LDN_design_v7.pdf">PRELIMINARY DESIGN OF THE LUNAR DATA NETWORK CONSTELLATION ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#SpaceX`, `#Lunarlink`, `#卫星通信`, `#航天基础设施`, `#FCC`
-
----
-
-<a id="item-tech-news-5"></a>
-### [Thysrael/Horizon：AI 个性化新闻雷达登上 GitHub 日榜](https://github.com/Thysrael/Horizon) ⭐️ 7.5/10
-
-开源 Python 项目 Thysrael/Horizon 登上 GitHub 每日 trending 榜，其仓库描述称其为“用 AI 构建你专属的新闻雷达”，主打“减少噪音、更多信号”。截至该日报发布时，仓库累计获得 23,790 颗星，当日新增约 1,197 颗星。不过现有评估仅基于仓库元数据与项目描述，尚无关于其技术架构、实现深度或实际效果的可验证证据。
-
-github · Thysrael · 12月30日 00:59
-
-**「背景」** GitHub 每日 trending 榜按星标增长速度列出当日最受关注的新仓库，是观察开源项目社区热度的常用窗口。Horizon 的定位是“新闻雷达”，即帮助读者从海量资讯中过滤噪音、获取个性化信号的聚合工具。
-
-**「影响」** 对希望自建资讯聚合的读者而言，Horizon 声称支持从 RSS、Hacker News、Reddit、Telegram、X 和 GitHub 等多类来源汇集内容，并通过“Processing Profiles”为不同内容类型设置独立评分规则与输出结构，以生成定制化的每日简报；项目以 MIT 许可证开源 Python 代码，可自行部署或审查。另需注意，第三方追踪站 RepoRadar 与 NitPicks 分别记录其星标数为 15.7K 与 13,888，明显低于本日报的 23,790，可能反映这些站点数据滞后于项目的快速增长。
+**「影响」** 对开发者与需要微信自动化的组织而言，该项目将桌面应用、CLI、HTTP/WebSocket API 和 OpenClaw 插件统一在同一个 Rust 守护进程后端上，直接与微信服务器通信，从而避开了 GUI 点击、无障碍抓取、VNC 容器以及会在官方客户端更新时失效的 Windows DLL/内存钩子等 RPA 方案。一篇 2026 年 2 月的文章称其以纯 Rust 为 Linux 重实现微信；依赖官方客户端或 Windows 环境的用户应先确认平台支持情况再评估迁移。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/Thysrael/Horizon">GitHub - Thysrael / Horizon : Your personal AI news radar .</a></li>
-<li><a href="https://reporadar.spreix.com/repos/Thysrael/Horizon">Thysrael / Horizon : Your own AI -powered news radar … | RepoRadar</a></li>
-<li><a href="https://nitpicks.net/github/repos/thysrael-horizon">Horizon — Open-Source Python GitHub Repository · NitPicks</a></li>
-
-</ul>
-</details>
-
-**标签**: `#open-source`, `#ai-tools`, `#news-aggregation`, `#python`
-
----
-
-<a id="item-tech-news-6"></a>
-### [raea：Rust/Bevy AI 渲染引擎登上 GitHub 趋势榜](https://github.com/shinyobjectz/raea) ⭐️ 7.5/10
-
-开源项目 shinyobjectz/raea（"Render Anything Engine"）登上 GitHub 每日趋势榜，累计获得 7,797 颗星，当日新增 295 颗。该引擎以 Rust + Bevy 为核心，在本地 GPU 上渲染视频、动态图形、3D 与游戏，产出内容以 React 和 TypeScript 编写，支持 macOS、Linux 和 Windows。用户用自然语言告诉 AI 想制作什么，由 AI 生成代码后交给引擎渲染；不过仅凭仓库描述难以验证其渲染能力的实际深度。
-
-github · shinyobjectz · 12月30日 00:59
-
-**「背景」** raea 的模式是"AI 写码、本地渲染"：用户在 raea 应用聊天中向自己的 AI（如 Claude、ChatGPT、Kimi 或本地模型）描述想做的视频、动态图形、3D 或游戏，AI 生成代码，引擎再在用户自己的 GPU 上完成渲染。仓库主页确认其技术栈为 Rust + Bevy，目标平台覆盖 macOS、Linux 和 Windows，项目也已建立 Releases 发布页。
-
-**「影响」** 对开发者而言，raea 提供了一条让 AI 编码助手生成的 React/TypeScript 场景直接进入 Bevy 本地 GPU 渲染管线的路径，据第三方介绍还支持 glTF 场景与自动化帧质量检查；但对只想拿到成片的营销与视频剪辑人员，编译器和场景代码的配置仍是明显门槛。此外，Seed Imagine 等第三方站点已出现基于 Raea 的在线渲染工作流，与开源本体的本地 GPU 渲染定位并不一致，引用时需注意区分。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/shinyobjectz/raea">GitHub - shinyobjectz / raea : Render Anything Engine : tell your AI...</a></li>
-<li><a href="https://bestgithubrepositories.com/shinyobjectz/raea">shinyobjectz / raea : Render Anything Engine : tell your AI</a></li>
-<li><a href="https://github.com/shinyobjectz/raea/releases">Releases · shinyobjectz/raea · GitHub</a></li>
-<li><a href="https://www.nanobanana-ai.org/raea">Raea 3D Product &amp; Isometric Render Stills | Nano Banana AI</a></li>
-<li><a href="https://www.seedimagine.com/raea/">Raea 3D Render Engine Online Video Studio | Seed Imagine</a></li>
-<li><a href="https://www.deepseek-video.org/raea">Raea AI Video Maker — 3D &amp; Motion Graphics | DeepSeek Video</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI-generated content`, `#game engine`, `#real-time rendering`, `#Rust/Bevy`, `#open source`
-
----
-
-<a id="item-tech-news-7"></a>
-### [RAGFlow 登 GitHub 日热榜，定位转向智能体原生数据库](https://github.com/infiniflow/ragflow) ⭐️ 7.5/10
-
-开源 RAG 引擎 RAGFlow（infiniflow/ragflow）出现在 GitHub 日热榜上，单日新增约 280 星，总星数约 96,674，是当前 AI/LLM 工具链中社区热度最高的项目之一。该项目以 Go 编写，热榜描述称其已从检索增强生成（RAG）引擎「成长为」智能体原生数据库，即面向 AI 智能体的上下文基础设施。需要指出，本条仅为热榜摘要，其中「智能体原生数据库」属于项目方的定位说法，条目本身未提供版本发布或性能实测数据。
-
-github · infiniflow · 12月30日 00:59
-
-**「背景」** 检索增强生成（RAG）指让大语言模型在生成回答前先检索外部知识库，以引入私有数据并降低幻觉的技术路线。RAGFlow 是这条路线上的开源引擎，热榜条目将其描述为已从 RAG 引擎扩展为智能体原生的上下文基础设施，理解这一概念转变是把握该项目当前定位的前提。
-
-**「影响」** 对开发者而言，RAGFlow 1.0 已于 2026 年 11 月 9 日正式发布，项目从端到端 RAG 引擎转向「智能体原生数据库」，提供融合上下文引擎与预置智能体模板，帮助开发者把复杂数据转化为可上线的 AI 系统；同期 arXiv 论文（2026 年 10 月 30 日）也将「上下文」视为基础设施层，并指出智能体循环中重复查询、重读文档会浪费上下文窗口，与 RAGFlow 的新定位相呼应。已将 RAGFlow 用作纯检索组件的团队应留意其能力重心已转向智能体场景。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/infiniflow/ragflow">GitHub - infiniflow/ragflow: RAGFlow is an agent-native ...</a></li>
-<li><a href="https://ragflow.io/blog/announcing-ragflow-1.0-beyond-rag-toward-an-agent-native-database">Announcing RAGFlow 1.0: Beyond RAG, Toward an Agent Native ...</a></li>
-<li><a href="https://arxiv.org/abs/2610.41172">[2610.41172] Context as Infrastructure: Knowledge Compilation ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#RAG`, `#open-source`, `#AI infrastructure`, `#LLM tooling`, `#Go`
-
----
-
-<a id="item-tech-news-8"></a>
-### [Telegram 开源 TinyASR：INT4 量化 Zipformer 支持 75 种语言的端侧语音识别](https://github.com/dkaraush/tinyasr) ⭐️ 7.5/10
-
-Telegram 在 GitHub 与 Hugging Face 上开源了 tinyasr 语音识别库，提供基于 INT4 量化的 Zipformer 模型，覆盖 75 种语言，单个语言模型仅约 30–38 MiB。模型可在手机、电脑和浏览器（WebAssembly）上运行，任何人都可免费用于自己的项目。创始人 Pavel Durov 称 TinyASR 是 Hugging Face 全类别排名第一的模型、也是这 75 种语言里最好的端侧语音转文字模型，但这一说法属于未经独立验证的宣传性表述。
-
-telegram · zaihuapd · 12月29日 16:11
-
-**「背景」** tinyasr 采用“每语言一个 INT4 量化 Zipformer 模型”的设计，而不是把所有语种合并进单个大模型；Hugging Face 页面同时提供对应的 float32 检查点，GitHub 仓库则将其描述为在约 30–38 MiB 的极小下载体积下提供有竞争力的多语言 ASR 精度。需要注意的是，第三方报道 traictory 称 Hugging Face 排行榜在英语短音频类别将其排在 91 个模型中的末位，与 Durov 的“全类别第一”说法相矛盾。
-
-**「影响」** Telegram 已将 TinyASR 集成到官方 Android 客户端，Android 用户的端侧离线听写由此成为实际功能。开发者若要将其用于自己的项目，可参考第三方在 Linux x86 CPU 上用 C harness 与 faster-whisper 对比速度、WER 和内存的测试；但中文博客宣称的“推理最高 120 倍实时、中文 FLEURS 错误率 10.0、优于 Whisper.cpp”属单方测试数据，采用前应自行验证。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/dkaraush/tinyasr">GitHub - dkaraush/tinyasr: Lightweight speech recognition ...</a></li>
-<li><a href="https://huggingface.co/TelegramMessenger/TinyASR">TelegramMessenger/TinyASR · Hugging Face</a></li>
-<li><a href="https://traictory.com/news/2026-12-28-telegram-tiny-asr">Telegram&#x27;s TinyASR: 75 languages in 34 MB, ranked 91st of 91 ...</a></li>
-<li><a href="https://news.qq.com/rain/a/20261228A0E40S00">Telegram开源端侧语音模型TinyASR：单语言包30至38MiB，自测手机离线...</a></li>
-<li><a href="https://blog.csdn.net/gitblog_00850/article/details/173245535">30MB打赢1.2GB？Telegram开源的TinyASR，对Whisper.cpp发起“离线听写“...</a></li>
-<li><a href="https://computingforgeeks.com/telegram-tinyasr-linux/">Telegram TinyASR on Linux: CPU Speed and WER vs faster-whisper</a></li>
-
-</ul>
-</details>
-
-**标签**: `#speech-recognition`, `#on-device-ml`, `#open-source-models`, `#model-quantization`, `#telegram`
-
----
-
-<a id="item-tech-news-9"></a>
-### [agent-sprite-forge：用代理技能生成 2D 游戏美术与浏览器游戏](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 7.0/10
-
-GitHub 仓库 0x0funky/agent-sprite-forge 今日新增 2,086 颗星，总数达 13,032，登上 Python 趋势榜。该项目以“代理技能”（agent skills）形式组织工具，据作者描述可将文字请求转化为 2D 游戏美术（角色、动作、地图），并进一步生成可在浏览器中直接游玩的游戏。需要说明的是，这些能力目前均为作者自述，提供的元数据较薄，实际生成质量与代码水平尚无法从描述独立验证。
-
-github · 0x0funky · 12月30日 00:59
-
-**「背景」** “代理技能”是供 AI 编码代理调用的模块化能力，可让 Claude Code、Codex、Gemini、Grok 等代理执行专门任务；agent-sprite-forge 即按此形式组织，SkillsMP 收录了其中的 5 个技能。仓库热度增长明显：据 Ai Lately 统计，2026 年 11 月 7 日其星标约为 5,361，而当前已达 13,032。此外，仓库标签列出 antigravity、claude-code、codex、gemini、grok 等，表明其技能面向这些代理环境。
-
-**「影响」** 对独立游戏开发者和 AI 代理用户而言，这是一个可免费获取的开源试用路径：用文字请求生成角色、动作、地图等 2D 美术乃至可玩的浏览器游戏。由于能力描述未经独立验证，采用前宜自行测试实际生成质量。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/0x0funky/agent-sprite-forge">GitHub - 0 x 0 funky / agent - sprite - forge : Agent skills that turn...</a></li>
-<li><a href="https://skillsmp.com/creators/0x0funky/agent-sprite-forge">0 x 0 funky / agent - sprite - forge Agent Skills on Gi... | SkillsMP</a></li>
-<li><a href="https://ailately.com/skills/agent-sprite-forge">agent - sprite - forge : an AI skill with 5,361 GitHub stars</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI agents`, `#generative art`, `#game development`, `#open source`, `#Python`
-
----
-
-<a id="item-tech-news-10"></a>
-### [Rust 开源微信客户端 agent-wechat 登 GitHub 热榜](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
-
-Rust 编写的开源微信客户端替代项目 thisnick/agent-wechat 登上 GitHub 每日趋势榜，单日新增 1,877 星，总星数达 5,136。该项目为桌面、命令行、HTTP API 和 AI 代理（OpenClaw）提供官方微信之外的客户端替代方案，显示出社区对这类开发者工具的兴趣。
-
-github · thisnick · 12月30日 00:59
-
-**「背景」** 项目文档显示，其核心是 wx serve 进程：它直接与微信服务器通信，无需运行官方微信应用或桌面端；wx CLI、OpenClaw 插件以及任何自建应用都通过它的 HTTP API 访问微信。该项目基于官方微信 Linux 版实现，目标是把完整微信客户端能力带到桌面、CLI、API 和 AI 代理。此外，OpenClaw 的微信频道插件 @agent-wechat/wechat 已发布于 npm，最新版本 0.11.15，约三个月前更新。
-
-**「影响」** 对需要在服务器上运行微信、或把微信接入 AI 代理与自动化脚本的开发者而言，这意味着可以不依赖官方桌面客户端，通过 HTTP API、wx CLI 或 OpenClaw 插件直接使用微信。需要注意的是，npm 插件版本仍为 0.11.15（0.x 阶段），项目成熟度有限，生产使用前宜自行验证稳定性。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick/agent-wechat: Open source WeChat client ...</a></li>
+<li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick / agent - wechat : Open source WeChat client ...</a></li>
 <li><a href="https://thisnick.github.io/agent-wechat/">Run WeChat on a server and use it from the CLI , AI agents or your...</a></li>
-<li><a href="https://www.npmjs.com/package/@agent-wechat/wechat">@agent-wechat/wechat - npm</a></li>
+<li><a href="https://ageshio.dev/repo/thisnick/agent-wechat/">A Rust WeChat client that skips the official app and RPA ...</a></li>
+<li><a href="https://www.80aj.com/2026/12/28/agent-wechat-one-rust-backend-for-ab218/">agent-wechat: One Rust Backend for WeChat Desktop, CLI, API ...</a></li>
 
 </ul>
 </details>
@@ -295,217 +131,371 @@ github · thisnick · 12月30日 00:59
 
 ---
 
-<a id="item-tech-news-11"></a>
-### [Agent-Reach：开源 CLI 统一免费读取六大内容平台](https://github.com/Panniantong/Agent-Reach) ⭐️ 7.0/10
+<a id="item-tech-news-5"></a>
+### [glibc 26 年老漏洞：无密码本地提权至 root](https://wakefield.co/research/glibc-local-privilege-escalation) ⭐️ 7.5/10
 
-Panniantong/Agent-Reach 是一款登上 GitHub 每日趋势榜的开源 Python CLI，通过单一命令行接口让 AI 代理读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili 与 XiaoHongShu，项目自称零 API 费用。该仓库当前拥有 130,265 颗星，当日新增约 1,676 颗星。它针对代理开发者面临的平台接入碎片化与成本问题，但现有资料未提供抓取实现、稳定性等技术细节。
+安全研究机构 Wakefield 披露了一个潜伏约 26 年的 glibc 本地提权漏洞：攻击者无需密码即可在受影响系统上获取 root 权限。漏洞位于 glibc 的国际化消息翻译路径中，与 OUTPUT\_CHARSET 等环境变量的处理缺陷有关。该研究在 Hacker News 上获得 803 分和 325 条评论，社区围绕其字符串处理问题展开了深入的技术分析。
 
-github · Panniantong · 12月30日 00:59
+hackernews · MrFinch · 12月29日 20:01 · [社区讨论](https://news.ycombinator.com/item?id=51109070)
 
-**「背景」** Agent-Reach 以 Python 编写，第三方工具站 Kitploit 的介绍称，用户把一段提示复制给自己的代理后，几分钟内即可读取推文、搜索 Reddit、观看 Bilibili，已安装用户可用一条命令完成更新。GitGenius 的仓库快照记录为 12.1 万以上星标、1.1 万以上 fork，最后一次推送在 2026 年 12 月 12 日，与趋势榜快照的星数存在时间差。
+**「背景」** glibc 是几乎所有主流 Linux 发行版搭载的基础 C 运行时库。该漏洞编号为 CVE-2026-136270（CVSS 7.8），于 2026 年 12 月披露，影响 glibc 2.2 至 2.44 版本。根因是 intl/dcigettext.c 中的 get\_output\_charset\(\) 通过普通 getenv\(\) 读取 OUTPUT\_CHARSET 环境变量，并将其作为 iconv 转换目标处理每一条翻译消息——包括作为 printf\(\) 格式字符串传入的消息。Wakefield 的验证场景是在 Debian 12 上设置 LANGUAGE=de 和 OUTPUT\_CHARSET=UTF-7，然后以无效参数运行 su。
 
-**「影响」** 对代理开发者而言，一个 CLI 即可替代为各平台分别编写集成并支付 API 费用的方案；但由于项目依赖网页抓取（标签含 web scraping）而非官方 API，平台反爬策略或条款变化可能影响其长期可用性，集成前应评估这一风险。
+**「影响」** 对运行受影响 glibc 版本的 Linux 系统而言，任何拥有本地访问权限的用户（包括受限账户）都可能无需密码提权到 root，因此管理员应关注发行版补丁并审查本地账户权限。由于这是本地提权而非远程漏洞，远程攻击者无法直接利用，但多用户系统和共享主机的风险更高。
+
+**「社区讨论」** 评论者 BoppreH 逐条剖析了漏洞成因：glibc 对特权环境变量名的黑名单漏掉了 OUTPUT\_CHARSET，字符集名接受可编程替换规则，未知选项被静默忽略——攻击者正是借此注入字节，且 NUL 分隔符经 UTF-7 编码后变为 +AA，改变了 strlen 计算的长度。另一位评论者 tux1968 指出文章未附带 exploit.py，因此无法自行验证漏洞。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/Panniantong/Agent-Reach">GitHub - Panniantong / Agent - Reach : Give your AI agent eyes to see...</a></li>
-<li><a href="https://kitploit.com/en/tools/github/panniantong/agent-reach">Agent - Reach — Give your AI agent eyes to see the entire... | Kitploit</a></li>
-<li><a href="https://www.gitgenius.co/repos/Panniantong/Agent-Reach">Panniantong / Agent - Reach : 121k+ stars, 11k+ forks | GitGenius</a></li>
+<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">glibc local root bug, CVE-2026-136270 · Wakefield</a></li>
+<li><a href="https://aviatrix.ai/threat-research-center/26-year-old-glibc-flaw-local-privilege-escalation-ubuntu-debian-cve-2026-136270/">CVE-2026-136270: 26-Year-Old glibc Flaw Enables Local Privilege ...</a></li>
+<li><a href="https://github.com/Ssss4562/cve-2026-136270-poc">GitHub - Ssss4562/cve-2026-136270-poc: CVE-2026-136270: glibc ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI agents`, `#developer tools`, `#web scraping`, `#open source`, `#CLI`
+**标签**: `#Security Vulnerability`, `#glibc`, `#Linux Systems`, `#Privilege Escalation`, `#Open Source Security`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [匿名仓库声称证明 GL\_n 数域朗兰兹互反律与广义黎曼猜想](https://github.com/constantterm/gln) ⭐️ 7.5/10
+
+匿名 GitHub 账号 constantterm/gln 上传了据称完成证明的仓库，宣称证明了数域上 GL\_n 的朗兰兹互反律与广义黎曼猜想，有评论者认为这是此前一份删减版声明的未删减版本。该证明尚未经过任何独立验证，Hacker News 上的讨论者明确表示其价值取决于
+
+hackernews · eab- · 12月29日 11:58 · [社区讨论](https://news.ycombinator.com/item?id=51102377)
+
+**「背景」** 朗兰兹互反律断言数域上的伽罗瓦表示与 GL\_n 自守表示之间存在系统对应，是朗兰兹纲领的核心目标；广义黎曼猜想则是黎曼猜想向更广泛 L-函数零点的推广。几天前，John Baez 在博客中讨论了包含这两类问题的
+
+**「影响」** 若证明经得起检验，它将一并解决 ProofAtlas 顶级开放问题榜单上的多个条目：\#9 朗兰兹互反律、\#21 数域上椭圆曲线的模性、\#27 Fontaine-Mazur、\#47 广义 Ramanujan 猜想与 \#58 weight-monodromy 猜想；据一段视频描述，相关上传包含约 1800 万行 Lean 代码。对数论研究者而言，紧迫的实际问题是社区能否对该形式化证明完成机器检验——在验证通过之前，任何依赖这些结论的工作都应视为未确认。
+
+**「社区讨论」** 最有价值的线索是 xcodevn 的来源比对：删减版与未删减版仓库中完全吻合的 100 列换行格式让他推断该声明很可能出自 Alpoge 或其合作者——这是归属推测而非已确认事实；QuesnayJr 列出了若证明成立将被解决的问题清单，mfn 则认为这预示着问题一旦形式化，解决通常不到一周，将改变学术研究的组织方式。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=51102377">Langlands reciprocity for GL _ n over number fields and Grand ...</a></li>
+<li><a href="https://www.youtube.com/watch?v=pGTt7OQWDnM">Grand Unifying Theory of Maths Solved!! The Langlands Claim ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#mathematics`, `#number theory`, `#Langlands program`, `#Grand Riemann Hypothesis`, `#research claims`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [Telegram 开源 TinyASR：75 种语言、30–38 MiB 的端侧语音识别模型](https://github.com/dkaraush/tinyasr) ⭐️ 7.5/10
+
+Telegram 在 GitHub 与 Hugging Face 上发布了开源语音识别库 tinyasr，提供 INT4 量化 Zipformer 模型，覆盖 75 种语言，单个模型仅约 30–38 MiB，可在手机、桌面和浏览器（WebAssembly）中运行，任何人都可免费用于自己的项目。创始人 Pavel Durov 称 TinyASR 是 Hugging Face 全类别排名第一的模型，但这一说法属于官方宣传口径，尚无独立验证，且报道本身缺乏架构细节。
+
+telegram · zaihuapd · 12月29日 16:11
+
+**「背景」** 端侧语音识别指在设备本地完成语音转文字，无需将音频上传云端，可保护隐私并支持离线使用；INT4 量化则把模型权重压缩到 4 位整数，以较小的精度损失换取极小的模型体积，使数十 MiB 的模型得以在手机或浏览器中运行。
+
+**「影响」** 对需要离线或隐私优先的多语言转写场景的开发者，TinyASR 的小体积与免费协议降低了采用门槛，但精度宣传需要独立验证：Durov 声称的"Hugging Face 全类别第一"与第三方报道相矛盾，traictory 称其在 Hugging Face 排行榜的英语短文本类别排名末位（91/91）。此外，仓库以 GPL-3.0 协议发布，集成进闭源产品前需评估 copyleft 义务；Hugging Face 页面还提供对应的 float32 检查点，可供需要更高精度的场景使用。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/dkaraush/tinyasr">GitHub - dkaraush/tinyasr: Lightweight speech recognition ...</a></li>
+<li><a href="https://traictory.com/news/2026-12-28-telegram-tiny-asr">Telegram&#x27;s TinyASR: 75 languages in 34 MB, ranked 91st of 91 ...</a></li>
+<li><a href="https://huggingface.co/TelegramMessenger/TinyASR">TelegramMessenger/TinyASR · Hugging Face</a></li>
+
+</ul>
+</details>
+
+**标签**: `#speech recognition`, `#on-device AI`, `#open source`, `#model quantization`, `#Telegram`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [英伟达客户考虑替代芯片，谷歌 2027 年 TPU 产量或追平英伟达](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/) ⭐️ 7.5/10
+
+路透社 12 月 29 日援引知情人士报道，英伟达客户越来越愿意讨论改用谷歌 TPU 和 AMD 芯片，谷歌预计其 2027 年芯片产量可追平英伟达。Meta 已同意租用谷歌与黑石合资公司 2027 年大部分 TPU 产能。短期财务影响可能有限：英伟达称芯片供不应求，预计下一财年营收增长 75%；微软商业业务 CEO 表示不愿受制于任何单一供应商，将继续自研芯片。报道还提到黄仁勋上月辞职后复职，英伟达仍面临美国议员审查。
+
+telegram · zaihuapd · 12月30日 02:09
+
+**「背景」** 路透社 2025 年 11 月 25 日曾报道，Meta 正与谷歌谈判，拟自 2027 年起斥资数十亿美元购买谷歌芯片用于其数据中心（The Information 率先披露）；本次报道显示相关谈判已落地为 Meta 租用谷歌—黑石合资公司 2027 年大部分 TPU 产能，据 Markets.com，该租赁通过 Crux AI 安排。TPU 是谷歌自研的 AI 加速芯片，也是英伟达 GPU 在超大规模数据中心场景下的主要替代选项之一。
+
+**「影响」** 对云厂商与 AI 基础设施采购方而言，Meta 锁定 2027 年大部分 TPU 产能意味着谷歌替代供应开始形成实际规模，降低对英伟达单一供应商的依赖有了可执行的采购路径；但英伟达称芯片仍供不应求、预计下一财年营收增长 75%，短期内替代的实际财务冲击有限。政策层面，英伟达 11 月 23 日迫于美国总统特朗普压力复职黄仁勋后遭两党议员公开批评并主张收紧对华出口限制，黄仁勋 12 月初赴国会作证后审查仍在持续，出口管制走向将直接影响英伟达产能与客户采购选择。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.markets.com/news/nvidia-customers-google-amd-ai-chips">Nvidia Buyers Weigh Google and AMD AI Chips | Markets.com</a></li>
+<li><a href="https://www.reuters.com/business/meta-talks-spend-billions-googles-chips-information-reports-2025-11-25/">Meta in talks to spend billions on Google&#x27;s chips, The ...</a></li>
+<li><a href="https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/">Huang returns as Nvidia CEO after Trump intervention in ...</a></li>
+<li><a href="https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html">Nvidia’s Future Is One of Unrelenting Scrutiny - The New York ...</a></li>
+<li><a href="https://www.reuters.com/business/lawmakers-criticize-nvidia-decision-reinstate-huang-ceo-2026-11-23/">US lawmakers criticize Nvidia decision to reinstate Huang as ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI chips`, `#NVIDIA`, `#Google TPU`, `#semiconductor industry`, `#tech industry news`
+
+---
+
+<a id="item-tech-news-9"></a>
+### [agent-sprite-forge：AI 技能把需求变成可玩的浏览器游戏](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 7.0/10
+
+开源 Python 项目 0x0funky/agent-sprite-forge 登上 GitHub 热榜，单日新增 2,086 星，总星数达 13,321。该项目是一组 agent 技能，能把文字需求转化为 2D 游戏美术——角色、动作、地图，现在还能生成可在浏览器中游玩的完整游戏。
+
+github · 0x0funky · 12月30日 03:07
+
+**「背景」** agent skills 是可安装进 AI 代理的开源能力包，skills.sh 目录收录了 0x0funky/agent-sprite-forge 的 5 个技能（generate2dsprite、generate2dmap、video2dsprite 等），可用 \`npx skills add 0x0funky/agent-sprite-forge\` 安装。该项目把文字需求转化为 2D 游戏美术，v1.0 新增从单个角色生成可在浏览器游玩的完整游戏，包括 HD-2D Boss 战、带真实纵深的横版卷轴和可供行走的活地图。
+
+**「影响」** 对独立开发者和原型制作者而言，这套技能意味着从一句文字描述直接产出角色精灵图、动画帧乃至可玩浏览器 demo：仓库展示的两只水獭精灵即由 AI 单独从描述生成。流水线最终把每个动作打包为适配 Godot、Aseprite 或网页游戏的成品，采用速度也有数据佐证——第三方统计 2026 年 11 月 7 日约 5,361 星，如今已达 13,321 星。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge">GitHub - 0x0funky/agent-sprite-forge: Agent skills that turn ...</a></li>
+<li><a href="https://www.skills.sh/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge — Agent skills</a></li>
+<li><a href="https://ailately.com/skills/agent-sprite-forge">agent - sprite - forge : an AI skill with 5,361 GitHub stars</a></li>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge?ref=futuretoolai">GitHub - 0x0funky/agent-sprite-forge at futuretoolai</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI agents`, `#game development`, `#open source`, `#generative AI`, `#Python`
+
+---
+
+<a id="item-tech-news-10"></a>
+### [Decepticon 登 GitHub 热榜：自主红队 AI 代理单日涨 2,508 星](https://github.com/BitterSecurity/Decepticon) ⭐️ 7.0/10
+
+BitterSecurity/Decepticon 是一个描述为“面向红队的自主黑客代理”的开源 Python 项目，登上 GitHub 日榜，单日新增 2,508 星，总星数达 30,581。该项目面向安全从业者，用于红队作战。提供的榜单信息仅包含编程语言、星数和项目描述，未提供架构、能力或方法层面的技术细节，因此对其深度的判断只能基于项目类别与社区热度，而非已验证的实质内容。
+
+github · BitterSecurity · 12月30日 03:07
+
+**「背景」** 项目仓库页面显示，Decepticon 当前可安装的发布版仍是 Python CLI 与 Compose 栈，Compose 会启动 Quantum 镜像，而 Rust 移植正在进行中。社区已出现覆盖安装步骤、集成方式与局限性的首跑指南。第三方统计将其列入“Agent Memory, Evals &amp; Safety”分类，并记录本周约 8.9k 星的增速。
+
+**「影响」** 对红队操作者而言，第三方报道称 Decepticon 采用 Apache 2.0 许可证，能力覆盖侦察、利用、提权、横向移动与命令控制，并通过 Claude Code 与 OpenAI Codex 集成来管理评估——这意味着团队可能借助已有的 AI 编码工具自动化重复性测试任务。但需注意，这些能力描述来自第三方文章而非榜单本身，部署前应自行验证。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/BitterSecurity/Decepticon">GitHub - BitterSecurity / Decepticon : Autonomous Hacking Agent ...</a></li>
+<li><a href="https://dev.to/karleeov/decepticon-install-githubs-trending-autonomous-red-team-agent-277g">Decepticon : Install GitHub &#x27;s trending autonomous Red Team agent</a></li>
+<li><a href="https://geekrepomap.com/r/BitterSecurity/Decepticon">Decepticon : Autonomous Hacking Agent for Red Team ...</a></li>
+<li><a href="https://portal.vyprsec.ai/stories/decepticon-emerges-as-open-source-ai-red-team-agent-for-autonomous-security-test">Decepticon Emerges as Open-Source AI Red Team Agent for ...</a></li>
+<li><a href="https://cybersecuritynews.com/decepticon-ai-red-team-tool/">Decepticon – Autonomous Red Team Agent that Integrates Claude ...</a></li>
+<li><a href="https://www.coddykit.com/blog/decepticon-the-autonomous-red-team-agent-redefining-ai-penetration-testing-5130053">Decepticon: The Autonomous Red Team Agent Redefining AI ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI agents`, `#security`, `#red team`, `#open source`, `#Python`
+
+---
+
+<a id="item-tech-news-11"></a>
+### [raea 开源引擎：AI 指导创作，React/TypeScript 渲染视频与 3D](https://github.com/shinyobjectz/raea) ⭐️ 7.0/10
+
+GitHub trending 仓库 shinyobjectz/raea（自称 Render Anything Engine）提供一种 AI 指导的渲染引擎：用户告诉 AI 要制作什么，引擎以 React/TypeScript 产出视频、动态图形、3D 与游戏内容，由 Rust + Bevy 驱动并在本地 GPU 上渲染，支持 macOS、Linux 与 Windows。截至 2026-12-30 前后，该仓库累计约 8,002 颗星、日增约 295 颗星，社区热度较强。需要注意的是，上述能力主要来自仓库自述描述，其技术实现深度尚未经独立验证。
+
+github · shinyobjectz · 12月30日 03:07
+
+**「背景概念」** raea 的前提是“AI 指导创作”模式：用户用自然语言描述需求，AI 生成 React/TypeScript 组合代码，再由基于 Rust + Bevy 的渲染管线在本地 GPU 上执行渲染。Bevy 是 Rust 生态中的游戏引擎，这套组合意味着 Web 前端技术栈可被用于产出视频、3D 与游戏类内容，而非仅限于页面交互。
+
+**「影响」** 对 React/TypeScript 开发者而言，raea 提供了一条在既有技术栈内通过 AI 提示生成视频、动态图形、3D 与游戏的路径：内容以 React/TypeScript 组合编写并在本机 GPU 渲染，无需切换到传统游戏引擎工具链。仓库已建立 Releases 页面，表明存在版本发布渠道，但具体版本内容未在摘要中展示；由于实现深度未经独立验证，实际采用前宜自行评估其渲染管线的成熟度与本地 GPU 要求。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/shinyobjectz/raea/releases">Releases · shinyobjectz/raea · GitHub</a></li>
+<li><a href="https://www.skills.sh/shinyobjectz/raea/raea">raea — shinyobjectz/raea</a></li>
+
+</ul>
+</details>
+
+**标签**: `#ai-driven-rendering`, `#bevy-engine`, `#gpu-rendering`, `#react-typescript`, `#open-source-tools`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [impeccable：面向编码代理的设计词汇与审查工具](https://github.com/pbakaus/impeccable) ⭐️ 7.0/10
+### [RAGFlow 登 GitHub 趋势榜：日增 280 星，定位 agent-native 上下文基础设施](https://github.com/infiniflow/ragflow) ⭐️ 7.0/10
 
-GitHub 趋势仓库 pbakaus/impeccable（133,022 星，当日新增 561 星）是一个用 Rust 编写的开源工具，面向使用编码代理的开发者：它向代理安装"技能"，提供设计词汇（如 polish、bolder）以引导生成更有设计感的界面代码，并通过 critique 与 audit 工作流在代码交付前审查、剔除低质量的 AI 生成内容。安装无需账号，从项目根目录运行 npx 安装命令即可，安装器会自动检测本机编码工具并询问按项目还是全局安装。需要注意，仓库描述偏营销化，Rust 实现与代理集成的技术细节未在描述中展开，实际效果尚待验证。
+Infiniflow 的开源项目 RAGFlow 登上 GitHub 日趋势榜，总星数约 96,755，当日新增约 280 星。该项目自我定位为 "agent-native 数据库"，即从检索增强生成（RAG）引擎发展而来的上下文基础设施，主语言为 Go。趋势榜条目未说明今日热度上升的具体驱动因素。
 
-github · pbakaus · 12月30日 00:59
+github · infiniflow · 12月30日 03:07
 
-**「背景」** impeccable 针对的是编码代理生成界面代码时常见的低质量产出（所谓 "AI slop"）：它以技能（skills）形式注入代理，并在代理支持 hook 的位置运行检查，无需账号即可从项目根目录安装。其 critique 工作流会先确定一个稳定目标，运行两次独立评估，综合成设计批评并持久化快照，对话回复是主要交付物，快照仅作为该次运行的存档。
+**「背景」** 检索增强生成（RAG）通过检索外部知识库并将结果注入大语言模型上下文，以缓解模型幻觉与知识时效性问题。RAGFlow 即是围绕这一技术构建的开源引擎，并按项目描述进一步演进为面向 Agent 的上下文基础设施。
 
-**「影响」** 对使用编码代理的开发者而言，impeccable 把"交付前审查"纳入代理工作流：代理构建或改进界面后，critique 技能会产出设计批评与快照，用户据此决定下一步改进；官方文档（impeccable.style）提供安装、命令参考与工作流指南。兼容性前提是编码工具必须允许 hook——安装后还需完成工具自身的 hook 审批或工作区信任步骤（如 Codex 用户），否则检查无法运行。
+**「影响」** 对正在构建或评估 RAG 方案的开发者而言，官方已宣布 RAGFlow 1.0 正式发布并可用于生产环境：该版本基于一次完整的 Go 重写，显著降低部署与运行时开销，并引入全新的 Agentic Chat 体验。团队若考虑采用或升级，应注意这是基于 Go 的完整重写版本，并据此验证部署成本与既有工作流的兼容性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/pbakaus/impeccable">GitHub - pbakaus/impeccable: The design vocabulary for your ...</a></li>
-<li><a href="https://github.com/pbakaus/impeccable/blob/main/.agent/skills/impeccable/reference/critique.md">impeccable/.agent/skills/impeccable/reference/critique.md at ...</a></li>
-<li><a href="https://impeccable.style/">Impeccable : the bar for what you ship with AI agents</a></li>
-<li><a href="https://impeccable.style/docs/">Docs | Impeccable</a></li>
+<li><a href="https://github.com/infiniflow/ragflow/releases">Releases · infiniflow/ragflow · GitHub</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI coding agents`, `#developer tools`, `#Rust`, `#open source`, `#code quality`
+**标签**: `#retrieval-augmented-generation`, `#open-source`, `#ai-infrastructure`, `#llm-tools`, `#go`
 
 ---
 
 <a id="item-tech-news-13"></a>
-### [OpenAI 被曝明年销售自研芯片，广告收入拟覆盖免费用户成本](https://tech.ifeng.com/c/8zEVbgVvwYz) ⭐️ 7.0/10
+### [Agent-Reach：AI 代理的零费用多平台读取搜索 CLI](https://github.com/Panniantong/Agent-Reach) ⭐️ 7.0/10
 
-据英国《金融时报》12 月 28 日报道，知情人士称 OpenAI 计划明年通过开发定制模型、扩大广告业务及向第三方销售自研芯片来增收，重点开拓网络安全、量化交易和生命科学市场。公司预计 2027 年广告收入将覆盖全球免费用户的使用成本。目前 OpenAI 约一半收入来自超过 12 亿名个人用户，另一半来自企业订阅，而多数个人用户仍免费使用服务。该报道基于匿名信源，芯片销售业务尚属计划，需在与博通的合作进展顺利时才可能落地。
+Agent-Reach 登上 GitHub 每日趋势榜，总星数约 130,438，当日新增约 1,676 星，成为面向 AI 代理开发者的热门 Python CLI。它以单一命令行提供对 Twitter、Reddit、YouTube、GitHub、Bilibili 和小红书的读取与搜索能力，无需支付各平台 API 费用。需要注意的是，仓库描述带有宣传性质，代码质量无法仅凭趋势元数据验证；其 web scraping 标签表明访问基于网页抓取而非官方接口。
 
-telegram · zaihuapd · 12月29日 06:48
+github · Panniantong · 12月30日 03:07
 
-**「背景」** OpenAI 约一半收入来自超过 12 亿名个人用户、另一半来自企业订阅，多数个人用户仍免费使用服务，免费用户成本因此成为其商业化压力所在。该公司已与博通合作开发自研 AI 芯片一年多，为可能的第三方芯片销售业务奠定了基础。
+**「背景」** AI 代理要完成检索、问答等任务，通常需要读取和搜索网页内容，但 Twitter、Reddit、YouTube 等平台的官方 API 大多收费或限制严格，开发者往往要自行维护抓取代码。Agent-Reach 把这层多平台访问能力封装为一个 Python CLI，以“一个 CLI、零 API 费用”的方式提供给代理调用。
 
-**「影响」** 若芯片销售与广告变现计划落地，将直接回应 OpenAI 投资者对其削减成本、变现庞大用户基础的关切——据报道，该公司正筹备明年规模超 1 万亿美元的 IPO，且今年已被 Anthropic 超越、落后于公开市场竞争对手。芯片已被 OpenAI 列为最高投资优先级，博通 12 月 9 日财报中的 AI 收入（对照 217 亿美元指引）与 2027 财年展望被视为检验该计划能否兑现的早期信号。
+**「影响」** 对 Python 代理开发者而言，Agent-Reach 提供了一条无需购买平台 API 即可统一读取与搜索六个主流网站的路径，可直接嵌入代理工作流；据 Trendshift，它位列当日 GitHub 趋势仓库第一。仓库采用 MIT 许可证，但要求 Python 3.10+，旧版本环境需先升级才能使用。另需注意，第三方追踪数据存在出入（gitstars.io 显示 67,003 星，与趋势数据的 130,438 星不一致），热度数字宜以 GitHub 实时页面为准。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1">OpenAI ’s rocky road to IPO</a></li>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/openai-reportedly-makes-chips-top-153618895.html?fr=sycsrp_catchall">OpenAI Reportedly Makes Its Chips Its Top Investment Priority ...</a></li>
-<li><a href="https://www.ft.com/content/bdaf9f30-f0a3-4bbc-aca7-86e609335e8a?syn-25a6b1a6=1">OpenAI extends chip spending spree with multibillion-dollar ...</a></li>
+<li><a href="https://github.com/Panniantong/agent-reach">GitHub - Panniantong / Agent - Reach : Give your AI agent eyes to see...</a></li>
+<li><a href="https://gitstars.io/repo/github/Panniantong/Agent-Reach">Panniantong / Agent - Reach - gitstars.io</a></li>
+<li><a href="https://codebrowser.org/github/panniantong-agent-reach/">Panniantong / Agent - Reach GitHub Repository - Stars , Forks &amp; Docs</a></li>
 
 </ul>
 </details>
 
-**标签**: `#OpenAI`, `#AI chips`, `#custom silicon`, `#AI industry`, `#Broadcom`
+**标签**: `#AI agents`, `#developer tools`, `#CLI`, `#web scraping`, `#open source`
 
 ---
 
 <a id="item-tech-news-14"></a>
-### [谷歌 Gemini 测试端侧离线对话：可下载 Gemma 4 模型](https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/) ⭐️ 7.0/10
+### [impeccable：面向 AI 编码代理的设计词汇工具](https://github.com/pbakaus/impeccable) ⭐️ 7.0/10
 
-安卓版 Google 应用的 APK 拆解显示，谷歌正为 Gemini 测试端侧离线对话功能：测试界面将 Gemma 4 列为可下载模型，下载包约 2.6 GB，并包含后台下载、校验和验证与失败重试机制。用户可在同一对话中切换云端与端侧模型。谷歌尚未公布上线时间，现阶段无法实际测试离线回复效果，功能仍处于未确认的研发阶段。
+pbakaus/impeccable 是一款用 Rust 编写的开源工具，定位为 AI 编码代理的“设计词汇”，通过打磨、批评与审计等技能引导代理产出更高质量的代码，在发布前拦截“AI 垃圾”。据 GitHub 每日趋势榜，该仓库已累计获得 133,135 颗星，当日新增 561 颗星。需要说明的是，目前可核实的材料仅为趋势榜单与营销式描述，尚无 README、技术架构或使用细节佐证其实际能力。
 
-telegram · zaihuapd · 12月29日 15:26
+github · pbakaus · 12月30日 03:07
 
-**「背景」** Gemini 的对话生成目前依赖云端推理；端侧推理指将模型直接运行在手机上，无需网络即可生成回复。此次拆解发现的测试界面表明，谷歌正尝试把可下载的端侧模型引入 Gemini，但该能力尚未正式上线。
+**「背景」** impeccable 的工作方式是在编码代理内部注入设计判断：用户从项目根目录运行 npx impeccable install，即可为其编码工具安装一套技能，让代理清除低质输出、改进现有内容、创建新内容，并通过批评与审计检查结果。仓库由 pbakaus 用 Rust 编写，OSS Charts 与 GitDiscover 等第三方追踪站点收录的官方描述与趋势榜信息一致。
 
-**「影响」** 若功能落地，Android 用户下载约 2.6 GB 的 Gemma 4 模型后即可在无网环境下继续对话，并能在同一会话中切换云端与端侧模型而不丢失上下文。这与谷歌 12 月 2 日报道的离线查看最近聊天、离线排队语音提示等测试方向相衔接，显示其正系统性地扩展 Gemini 的离线能力。实际使用前需注意模型约 2.6 GB 的存储占用，且当前功能不可测试、上线时间未公布。
+**「影响」** 对使用 AI 代理构建界面的开发者，这意味着设计把关被嵌入代理工作流，覆盖从最初想法到合并拉取请求：代理启动新设计时会从 impeccable.style 目录获取一组视觉方向，若开启遥测，匿名记录的方向展示与用户选择会反馈给目录，使其随使用迭代，同时代理产出的界面可保持与设计系统一致。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/">Google could bring offline chats to Gemini on Android</a></li>
-<li><a href="https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996/">Google is working on offline chat and voice prompts for ...</a></li>
-<li><a href="https://nerdschalk.com/gemini-is-preparing-a-gemma-4-switch-for-offline-chats-apk-teardown/">Gemini Is Preparing a Gemma 4 Switch for Offline Chats [APK ...</a></li>
+<li><a href="https://github.com/pbakaus/impeccable">pbakaus / impeccable : The design vocabulary for your coding agent .</a></li>
+<li><a href="https://osscharts.com/repo/pbakaus/impeccable/">pbakaus / impeccable · GitHub stars · OSS Charts</a></li>
+<li><a href="https://gitdiscover.org/repositories/pbakaus/impeccable">impeccable by pbakaus - GitHub Repository Analysis | GitDiscover</a></li>
+<li><a href="https://impeccable.style/">Impeccable: the bar for what you ship with AI agents</a></li>
+<li><a href="https://impeccable.style/skills/">Impeccable: The missing design vocabulary for agents</a></li>
 
 </ul>
 </details>
 
-**标签**: `#on-device AI`, `#Google Gemini`, `#Gemma`, `#APK teardown`, `#offline inference`
+**标签**: `#AI coding agents`, `#developer tools`, `#code quality`, `#Rust`, `#open source`
 
 ---
 
 <a id="item-tech-news-15"></a>
-### [NHTSA 将特斯拉门把手调查扩大至约 370 万辆](https://static.nhtsa.gov/odi/inv/2026/INOA-EA26008-95646.pdf) ⭐️ 7.0/10
+### [小型、奇特、依赖性强：从零构建语言模型（视频）](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) ⭐️ 7.0/10
 
-美国国家公路交通安全管理局（NHTSA）12 月 28 日将特斯拉电子门把手调查从初步评估升级为工程分析，覆盖约 370 万辆车，涉及 Model S、X、3、Y 和 Cybertruck 五个车型。该机构已收到 34 起电子门把手失效投诉，其中 29 起报告乘员被困，另有 1 起受伤。失效机理是高压系统断电后车门把手与门锁仅依赖 12V 电池供电，电池没电时车主只能用跨接启动线外接供电才能进入车辆；车内虽有机械释放装置，找不到或不会用的人仍有被困风险。目前这是监管调查的升级，尚未确认召回。
+Aurelie Herbelot 在 2026 年第 40 届混沌通信大会（40c3）上发表了 38 分钟的演讲《小型的、奇特的、依赖强的：从零构建语言模型》，并配套发布了一个通过对话训练 10M 参数语言模型的 Flask 应用。团队用该工具训练出聊天机器人 Botchen：在约 30 万词（3×10⁵ 词）的语料上塑造其关注小动物与环保主义的角色，作为艺术项目推广 LLM 构建的平民化并暴露其语言缺陷。演讲视频已在 CCC 媒体平台公开，面向希望动手理解 LLM 内部机制的开发者与爱好者，属于教育性演示而非研究突破。
 
-telegram · zaihuapd · 12月30日 00:05
+hackernews · freelaptops · 12月29日 16:30 · [社区讨论](https://news.ycombinator.com/item?id=51106023)
 
-**「背景」** 2025 年 9 月，NHTSA 针对特斯拉 Model Y 电子门把手因 12V 电池电压过低而失效的投诉启动了初步评估；本次工程分析将同一问题的调查范围扩大至约 370 万辆、五个车型。
+**「背景」** 语言模型通常依赖海量语料与大规模算力进行预训练，'从零构建'对普通开发者而言门槛极高。本次演讲的切入点是把这个训练过程变成'与模型对话'：由 Flask 应用承载，使 10M 参数级别的模型可以在小规模语料上完成训练。Botchen 是这一工具产出的聊天机器人，团队以艺术项目的方式用它展示 LLM 的能力边界。
 
-**「影响」** 调查范围由最初约 17.4 万辆（2021 款 Model Y）扩大到约 370 万辆，NHTSA 表示其他车型被纳入是因为采用相同设计——电子外把手且没有外部可触及的机械应急开启装置。升级为工程分析使召回前景上升；在召回落地前，五款车型的车主需留意 12V 电池亏电可能导致车门无法从外部打开或从内部解锁。
+**「影响」** 对开发者而言，演讲配套的 Flask 训练工具与 Herbelot 在 GitHub（账号 minimalparts，20 个仓库）公开的代码，意味着无需大规模算力即可复现'对话式训练 10M 参数模型'的全过程——这正是评论区关于 8GB 显存是否够用之问所指向的实用关切。此外，据 Herbelot 个人网站，Botchen 已登上汉堡 Schauspielhaus 舞台，与一位政治哲学家共同进行 AI 批判表演，使该项目从教育演示延伸到公共批判实践。
+
+**「社区讨论」** 评论区最有价值的讨论集中在模型未能表达的语言现象上：usernomdeguerre 希望演讲更深入探讨否定、量化、泛指、可能世界、内涵、模态、溯因推理及个人方言（idolects）等被省略的方面，并追问这些省略的定义是否清晰、成因何在；jdw64 则提出 8GB 显存能否完成训练的实操疑问。以上为观众观点与疑问，并非已验证的结论。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/">NHTSA expands Tesla door handle probe to 3 . 7 M cars... | Electrek</a></li>
-<li><a href="https://static.nhtsa.gov/odi/inv/2026/INOA-EA26008-95646.pdf">OFFICE OF DEFECTS INVESTIGATION ODI RESUME - static.nhtsa.gov</a></li>
-<li><a href="https://www.reuters.com/legal/litigation/us-expands-tesla-door-handle-probe-37-million-vehicles-2026-12-29/">US regulator expands Tesla door handle probe to 3.7 million ...</a></li>
+<li><a href="https://aurelieherbelot.net/">The personal site of Aurelie Herbelot , Computational Semanticist.</a></li>
+<li><a href="https://github.com/minimalparts">minimalparts ( Aurelie Herbelot ) · GitHub</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Tesla`, `#NHTSA investigation`, `#vehicle safety`, `#electric vehicles`, `#automotive hardware`
+**标签**: `#language models`, `#machine learning`, `#education`, `#open source tools`, `#computational linguistics`
+
+---
+
+<a id="item-tech-news-16"></a>
+### [微软 CEO 纳德拉发文质疑 AI 能否真正改善普通人生活](https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off) ⭐️ 7.0/10
+
+微软 CEO 萨提亚·纳德拉公开发文，质疑当前 AI 革命是否真正改善了普通人的生活。他承认自己的看法每天都在变：不断扩大模型规模常让人觉得像获得了"超能力"，但他有时也会想，这一切是否真能让人们过得更好。纳德拉以文艺复兴作类比，称历史虽对那个时代充满好感，但亲历者未必都从中受益，并承认 AI 行业尚未证明这项技术能让多数人生活得更好。
+
+telegram · zaihuapd · 12月29日 13:24
+
+**「背景」** 纳德拉的类比指向一个历史现象：文艺复兴在后世被铭记为艺术与科学的黄金时代，但身处其中的人经历的是战争、瘟疫与社会动荡，历史的赞誉并不自动转化为亲历者的实际福祉。他借此提醒行业，评价 AI 时代的标准不应只是后代会惊叹什么，而应是当下人们的生活是否真正变好。
+
+**「影响」** 对关注 AI 落地与治理的读者和组织而言，纳德拉的表态将行业评价标准从"模型能力"推向"实际用途"：据 The Next Web 报道，他重申 12 月 6 日随笔中的观点——造出 AI 是一个前沿，让它用好是另一个前沿，后者的推进速度将决定多少人受益。据 Fortune 报道，他还警告 AI 代理应像文艺复兴时期的雇佣兵一样被对待：能力强，但并非总是可信，这对企业部署 AI 代理时的信任与治理设计提出了具体要求。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/">Microsoft&#x27; s Satya Nadella warns AI era could mirror the... | Fortune</a></li>
+<li><a href="https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off">Satya Nadella wonders if AI will ‘actually leave people better off’</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI 行业动态`, `#微软`, `#AI 社会影响`, `#科技领袖观点`, `#AI 伦理反思`
 
 ---
 
 ## 科技博客
 
 <a id="item-tech-blog-1"></a>
-### [面向 vLLM-Omni 的 Cloud TPU 后端发布](https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu) ⭐️ 5.0/10
+### [vLLM-Omni 云 TPU 后端发布：图像与视频生成](https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu) ⭐️ 5.0/10
 
 rss · vLLM Blog · 12月30日 00:00
 
-**「背景」** vLLM-Omni 将 vLLM 扩展到文本、图像、视频和音频等多模态模型，但其服务栈此前尚未支持 Cloud TPU。Google 与 Inferact 团队基于 2026 年 10 月推出的 vllm-torchtpu，发布了 vllm-omni-torchtpu 0.34.0 包，首次为 vLLM-Omni 的扩散推理提供 TPU 后端。
+**「背景」** vLLM-Omni 把 vLLM 扩展到文本、图像、视频、音频等多模态模型，但其服务栈此前没有 TPU 支持。Google 与 Inferact 团队发布的 vllm-omni-torchtpu 0.34.0 填补了这一空白，为 TPU v7x（Ironwood）带来首个扩散模型后端。
 
-**「方案」** 该插件作为 vLLM-Omni 的树外平台插件，构建在 vllm-torchtpu-core 之上，使扩散引擎、调度器和 OpenAI 兼容 API 无需修改即可在 TPU v7x（Ironwood）上运行。首版支持 FLUX、Qwen-Image、Wan 和 LTX-2 四个模型家族的图像与视频生成。加速依赖 Pallas 内核：Pallas flash attention 作为默认扩散注意力后端（PyTorch SDPA 为回退），并为 Wan 提供融合的 QK-norm 与 RoPE 内核。模型默认以 eager 模式运行，需通过 VLLM\_OMNI\_COMPILE 显式启用 torch.compile 编译（LTX-2 编译在路线图中）。并行方面支持四个维度——张量并行（TP）、CFG 并行、Ulysses 序列并行和 ring attention——可在单台 v7x 主机上扩展至 8 个设备，但暂不支持多主机。测试通过 PR CI 和夜间任务验证，输出与 diffusers 参考结果比对。需注意 TPU 在每次新分辨率、帧数或步数时会重新编译，测延迟前应发送预热请求。
+**「方案」** 该插件是 out-of-tree 平台插件，构建在 vllm-torchtpu-core 之上：vLLM-Omni 的扩散引擎、worker、模型运行器、调度器和 OpenAI 兼容 API 无需改动即可运行，插件只提供 TPU 注意力、Pallas 内核与分布式设置。首批支持 FLUX、Qwen-Image、Wan、LTX-2 四个模型家族，验证矩阵区分 PR CI 与 nightly-only（如 FLUX.1 dev、Wan 2.1 T2V 14B、LTX-2 仅 nightly）。内核方面，Pallas flash attention 是默认扩散注意力后端、SDPA 兜底，Wan 另有融合 QK-norm 与 RoPE 内核；默认 eager 模式，设 VLLM\_OMNI\_COMPILE 可用 torch.compile 编译 FLUX、Qwen-Image、Wan 的 transformer，LTX-2 编译在路线图上。并行扩展到单机 8 卡：TP 切分权重、CFG 切分条件/无条件引导、Ulysses 与 ring attention 切分序列。部署上要求 Python 3.12，且 vllm-torchtpu 与 vllm-omni-torchtpu 必须同版本（两者都运行时打补丁）；每个新分辨率/帧数/步数的首次请求会触发 TPU 编译，需先发 warm-up 请求。CI 在 TPU v7x 上跑 PR 测试与 nightly 单/多芯片任务，输出与 diffusers 参考结果比对。作者也坦承局限：仅支持单机、无性能基准，多主机、v6e 配方、shape bucketing、TeaCache/Cache-DiT、FP8 与语音模型均在路线图上。
 
-**「启示」** 这是一个扎实的基础性发布：它证明了 vLLM-Omni 的扩散服务栈可在 TPU 上无改动运行，并给出了明确的并行与内核方案，但尚无性能数据，其价值主要限于部署该技术栈的读者。
+**「启示」** 作者的核心论点是"平台插件 + 未修改的上层栈"让 vLLM-Omni 扩散管线在 TPU v7x 上开箱即用得到验证；对要在该栈上部署的工程师这是实用的起点，但缺少基准数据使其价值基本局限于这一特定组合。
 
-**标签**: `#TPU`, `#vLLM`, `#diffusion inference`, `#parallelism`, `#serving infrastructure`
+**标签**: `#release announcement`, `#TPU`, `#vLLM`, `#diffusion inference`, `#inference infrastructure`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [六部门印发城市基础设施建设“十五五”规划](https://www.bjnews.com.cn/detail/1798547765129904.html) ⭐️ 9.0/10
+### [六部门印发城市基础设施建设“十五五”规划](https://www.bjnews.com.cn/detail/1798547765129904.html) ⭐️ 8.0/10
 
-住房城乡建设部等六部门联合印发《全国城市基础设施建设“十五五”规划》，提出到 2030 年基本建成现代化城市基础设施体系，并明确“十五五”期间建设改造地下管网 77 万公里的目标。
+住房城乡建设部等六部门联合印发《全国城市基础设施建设“十五五”规划》，提出到 2030 年基本建成现代化城市基础设施体系，规划建设改造地下管网 77 万公里。
 
 telegram · zaihuapd · 12月29日 15:00
 
-**「背景」** 该规划属于“十五五”（2026—2030 年）规划体系：全国 31 个省份的“十五五”规划纲要已全部发布，此前相关部门还印发了《城市更新“十五五”规划》。
+**「背景」** “十五五”指 2026—2030 年规划期，该规划是六部门联合印发的全国性专项五年规划。
 
-**「影响」** 针对总规模约 390 万公里、存在老化问题的城市地下管网，77 万公里的建设改造将带动建筑、建材和市政公用事业等行业的投资需求，并改善城市居民供水、供热、燃气和排水防涝等设施条件。
+**「影响」** 77 万公里管网改造目标已纳入《城市更新“十五五”规划》主要指标并被列入市政基础设施提升工程，其中燃气管网约 20 万公里，意味着建筑、建材及市政公用行业在“十五五”期间将面临持续的改造工程量。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://paper.people.com.cn/rmrb/pc/attachement/202605/29/9e523e10-b07b-4b54-a251-315cc3b79338.pdf">paper.people.com.cn/rmrb/pc/attachement/202605/29/ 9 e523e10-b07...</a></li>
-<li><a href="https://www.stats.gov.cn/zs/tjwh/tjkw/tjqk/zgxxb/202606/P020260601322805162113.pdf">01B20260601C</a></li>
-<li><a href="https://news.cctv.com/2026/12/29/ARTIk5L4BOanT3G2HZuDt4fK261229.shtml">6部门联合印发《全国城市基础设施建设“十五五”规划》_新闻频道_央视网...</a></li>
-<li><a href="https://www.gov.cn/zhengce/202606/content_7072066.htm">“十五五”时期将建设改造约七十七万公里 城市地下管网如何“强筋健骨”_...</a></li>
-<li><a href="https://www.gov.cn/lianbo/202606/content_7071450.htm">“十五五”我国将建设改造城市地下管网约77万公里__中国政府网</a></li>
+<li><a href="https://www.drc.gov.cn/DocViewH5.aspx?chnid=379&amp;leafid=1338&amp;docid=2910128">drc.gov.cn/DocViewH5.aspx?chnid=379&amp;leafid=1338&amp;docid=2910128</a></li>
+<li><a href="https://www.bkeconomy.com/detail-1789043279129511.html">贝壳财经</a></li>
 
 </ul>
 </details>
 
-**标签**: `#城市基础设施`, `#十五五规划`, `#基础设施投资`, `#地下管网改造`, `#宏观政策`
+**标签**: `#基础设施投资`, `#城市规划`, `#政策规划`, `#地下管网`, `#十五五规划`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [蚂蚁集团孵化公司 RobbyAnt 完成 60 亿元 A 轮融资](https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/) ⭐️ 7.0/10
+### [2027 年设备更新和以旧换新国家补贴政策公布](https://www.news.cn/politics/20261229/4ee5be6c8b7943bca6c143c87052a460/c.html) ⭐️ 7.5/10
 
-蚂蚁集团孵化的具身智能公司 RobbyAnt 12 月 29 日宣布完成 60 亿元人民币（约 8.4 亿美元）A 轮融资，20 多家战略与财务投资方参与，公司未公布估值；融资将主要用于具身原生基础模型开发与商业化部署。
+国家发展改革委、财政部近日经国务院同意印发通知，部署 2027 年设备更新和消费品以旧换新政策，总体延续 2026 年支持范围，住宅电梯更新与家庭清洁机器人购置等纳入支持。
 
-telegram · zaihuapd · 12月29日 05:18
+telegram · zaihuapd · 12月29日 11:22
 
-**「背景」** RobbyAnt（中文名蚂蚁灵波）是蚂蚁集团布局具身智能的核心执行主体，蚂蚁集团今年 2 月已注册“ROBBYANT”商标；公司成立于 2024 年 12 月，专注为机器人打造通用智能。
+**「背景」** 这是对 2026 年已实施的同类补贴政策的延续，属于按年度部署的国家支持安排。
 
-**「影响」** 据腾讯新闻报道，传闻该轮估值超过 200 亿元人民币，公司未予证实；若属实，将为中国具身智能赛道提供一个规模罕见的融资定价参照。
+**「影响」** 政策覆盖新能源乘用车和皮卡换购、家庭清洁机器人购置、老旧小区电梯更新等场景，相关消费者和制造企业可依规申请补贴支持。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://wangjunjian.com/posts/2026-08-05-robbyant-embodied-intelligence-research/">蚂 蚁 灵波（ Robbyant ） 具 身 智 能 深度研究报告 - 军舰的日志</a></li>
-<li><a href="https://news.qq.com/rain/a/20260227A07ESY00">蚂 蚁 集 团 注册“ ROBBYANT ”商标 为 具 身 智 能 机器人 公 司 _腾讯新闻</a></li>
-<li><a href="https://news.qq.com/rain/a/20261229A0EOED00">蚂蚁灵波完成60亿元A轮融资，传估值超200亿元_腾讯新闻</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI融资`, `#具身智能`, `#蚂蚁集团`, `#创业公司`, `#科技投资`
+**标签**: `#China fiscal policy`, `#consumer trade-in subsidies`, `#equipment renewal program`, `#new energy vehicles`, `#cleaning robots`
 
 ---
 
 <a id="item-finance-news-3"></a>
-### [2027 年国家补贴政策公布，住宅电梯更新、清洁机器人获支持](https://www.news.cn/politics/20261229/4ee5be6c8b7943bca6c143c87052a460/c.html) ⭐️ 7.0/10
+### [2026 年预测市场回顾：交易量激增与监管之争将延续至 2027 年](https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html) ⭐️ 7.0/10
 
-国家发展改革委、财政部近日经国务院同意印发通知，部署 2027 年设备更新和消费品以旧换新政策。政策总体延续 2026 年支持内容，覆盖住宅电梯更新与老旧小区加装电梯、新能源乘用车和皮卡车换购、家庭清洁机器人购置、北方“煤改气”用户更换燃气壁挂炉等。
+2026 年成为预测市场的里程碑之年：据 Prediction.com 对 1 至 11 月数据的分析，组合合约（多个结果须全部猜中方可兑付的捆绑合约）占 Kalshi 总交易量的 53%以上，该品类交易量增长超 70 倍；年内还出现首例内幕交易刑事指控，州与联邦的监管权之争可能升级至美国最高法院。
 
-telegram · zaihuapd · 12月29日 11:22
+rss · CNBC Finance · 12月29日 14:51
 
-**「背景」** 该通知文号为发改环资〔2026〕1897 号；此前截至 12 月 25 日，两部门尚未公布 2027 年补贴细则与资金规模，部分地方政策已开始试点。
+**「背景」** 联邦层面主要由商品期货交易委员会（CFTC）监管，但第四巡回法院 4 月裁定预测市场均属联邦监管的“事件合约”，而其他巡回法院支持州以赌博为由监管，形成分歧；新泽西州上诉后，最高法院将于 1 月 8 日决定是否受理。
 
-**「影响」** 由于 2026 年“两新”政策已明确支持范围、补贴标准和工作要求，2027 年延续意味着居民家庭（厨房燃气安全改造、卫生间改造、清洁机器人购置）、北方“煤改气”用户和新能源车购车者的补贴支持保持连续，电梯更新与加装支持也继续惠及老旧小区居民。
+**「影响」** 新国会预计传唤行业高管作证，CFTC 新规则与众议院已通过的《Death Bets 法案》将限制战争、死亡类合约上架，直接影响平台可交易产品与交易者选择。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://finance.eastmoney.com/a/202612293966910779.html">两 部 委 发 布 2027 ...</a></li>
-<li><a href="https://www.guancha.cn/CaiJing/2026_12_25_913818.shtml">国 补 带动 消 费 超2万亿，明 年 将“优化”</a></li>
-<li><a href="https://www.news.cn/20251230/49b6f000c2234ff8b56635595fc23517/c.html">优化支持范围！2026年“两新”政策部署来了-新华网</a></li>
-
-</ul>
-</details>
-
-**标签**: `#fiscal policy`, `#consumer subsidies`, `#equipment renewal`, `#new energy vehicles`, `#trade-in program`
+**标签**: `#prediction markets`, `#financial regulation`, `#event contracts`, `#CFTC oversight`, `#market volume trends`
 
 ---
 {% endraw %}
