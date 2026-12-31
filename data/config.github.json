@@ -7,9 +7,13 @@
     "response_format": { "type": "json_object" },
     "temperature": 0.1,
     "max_tokens": 2048,
-    "throttle_sec": 5,
+        "throttle_sec": 5,
     "analysis_concurrency": 1,
-    "enrichment_concurrency": 1
+    "enrichment_concurrency": 1,
+    "languages": [
+      "zh",
+      "en"
+    ]
  },
   "processing": {
     "profiles_dir": "profiles",
