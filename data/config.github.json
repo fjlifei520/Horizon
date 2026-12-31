@@ -37,7 +37,7 @@
       "max_tokens": 2048,
       "throttle_sec": 8,
       "analysis_concurrency": 1,
-      "enrichment_concurrency": 1
+      "enrichment_concurrency": 1,
       "languages": [
       "zh"
     ]
