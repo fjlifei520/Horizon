@@ -1,7 +1,7 @@
 {
   "ai": {
     "provider": "openai",
-    "model": "Qwen/Qwen3.8-Flash-Next:auto",
+    "model": "ZhipuAI/GLM-4.7-Flash:auto",
     "base_url": "https://api-inference.modelscope.cn/v1",
     "api_key_env": "MODELSCOPE_API_KEY",
     "response_format": { "type": "json_object" },
