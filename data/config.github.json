@@ -1,7 +1,6 @@
 {
   "ai": {
-    "provider": "openai", 
-    "models": [
+      "models": [
     {
       "provider": "openai",
       "model": "ZhipuAI/GLM-4.7-Flash:auto",
