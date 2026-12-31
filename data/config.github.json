@@ -11,8 +11,7 @@
     "analysis_concurrency": 1,
     "enrichment_concurrency": 1,
     "languages": [
-      "zh",
-      "en"
+      "zh"
     ]
  },
   "processing": {
